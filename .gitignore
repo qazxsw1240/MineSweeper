@@ -1,0 +1,9 @@
+﻿.vs
+Temp
+Packages
+build
+ios_build.app
+Library
+Logs
+obj
+.vscode
